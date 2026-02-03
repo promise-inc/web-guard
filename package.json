@@ -1,0 +1,60 @@
+{
+  "name": "@promise-inc/web-guard",
+  "version": "0.1.0",
+  "description": "All-in-one web quality guard. Performance, A11y, SEO, Schema, Security and UX checks in CI and locally.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "web-guard": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "web-guard",
+    "performance",
+    "accessibility",
+    "a11y",
+    "seo",
+    "schema",
+    "security",
+    "ux",
+    "lighthouse",
+    "axe-core",
+    "wcag",
+    "json-ld",
+    "audit",
+    "ci",
+    "guard",
+    "promise-inc",
+    "open-source"
+  ],
+  "homepage": "https://promise.codes/open-source/web-guard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/promise-inc/web-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/promise-inc/web-guard/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "lighthouse": "^12.0.0",
+    "chrome-launcher": "^1.1.0",
+    "puppeteer": "^23.0.0",
+    "axe-core": "^4.10.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
